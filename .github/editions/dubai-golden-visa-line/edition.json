@@ -1,0 +1,26 @@
+{
+  "name": "dubai-golden-visa-line",
+  "github": "taza-ae/dubai-golden-visa-line",
+  "title": "Dubai Home Sales Around the AED 2M Golden Visa Line",
+  "subtitle": "Registered Dubai home sales by price band and month, ready and off-plan, 2016 to 2026",
+  "pretty_name": "Dubai's AED 2 million line",
+  "licence": {
+    "hf": {"license": "cc-by-4.0"},
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": ["data/*.csv", "results/*.csv", "LICENSE.md", "METHOD.md", "RULE-HISTORY.md", "DATA-DICTIONARY.md", "FACTS.md", "CHANGELOG.md", "CITATION.cff"],
+  "hf_images": ["img/quarters-light.svg", "img/steps-light.svg"],
+  "cover": ".github/social-preview.png",
+  "hf_tags": ["dubai", "uae", "real-estate", "housing", "golden-visa", "bunching", "house-prices", "open-data", "tabular", "dubai-land-department"],
+  "hf_size": "100K<n<1M",
+  "hf_configs": [
+    {"config_name": "sales_by_price_month", "data_files": "data/sales_by_price_month.csv", "default": true},
+    {"config_name": "ratios", "data_files": "results/ratios.csv"},
+    {"config_name": "by_quarter", "data_files": "results/by_quarter.csv"},
+    {"config_name": "bunching", "data_files": "results/bunching.csv"}
+  ],
+  "kaggle_keywords": ["real estate", "housing", "economics", "tabular", "asia"],
+  "notebook_title": "Dubai's AED 2M line: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-golden-visa-line"
+}

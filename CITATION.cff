@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-golden-visa-line. If you use these counts, please cite them as below and name the Dubai Land Department as the source of the records."
+type: dataset
+title: "Dubai's AED 2 million line: home sales around the Golden Visa property value, 2016 to 2026"
+abstract: >-
+  Registered home sales in Dubai by month, kind of sale (ready or off-plan) and AED 10,000 price band, with code that tests
+  whether sales gather just above AED 2,000,000, the property value for the UAE's 10-year Golden Visa, before and after the
+  rule took effect on 3 October 2022: ratios of sales just above to just below at several band widths, every other round price
+  as a placebo, a bunching estimate with bootstrap ranges, and a check by quarter. Counted by Taza from open data of the Dubai
+  Land Department. City counts by price only; no rows of the register.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-17"
+url: "https://taza-ae.github.io/dubai-golden-visa-line/"
+repository-code: "https://github.com/taza-ae/dubai-golden-visa-line"
+license: CC-BY-4.0
+keywords:
+  - Dubai
+  - Golden Visa
+  - bunching
+  - house prices
+  - residential property
+  - Dubai Land Department
+  - open data

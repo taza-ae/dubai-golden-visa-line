@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="960" height="560" fill="#0d1117"/>
+<text x="70" y="34" font-size="22" font-weight="700" fill="#e6edf3">Ready homes in Dubai: sales just above AED 2M per sale just below</text>
+<text x="70" y="60" font-size="15" fill="#9da7b3">Registered sales within 5% above the price, divided by those within 5% below, by quarter</text>
+<rect x="523.9" y="96" width="406.1" height="354" fill="#161b22"/>
+<text x="531.9" y="88" font-size="13" fill="#9da7b3">AED 2M property route in force from 3 Oct 2022 →</text>
+<line x1="70" x2="930" y1="450.0" y2="450.0" stroke="#30363d"/>
+<text x="60" y="455.0" font-size="13" text-anchor="end" fill="#9da7b3">0</text>
+<line x1="70" x2="930" y1="399.4" y2="399.4" stroke="#30363d"/>
+<text x="60" y="404.4" font-size="13" text-anchor="end" fill="#9da7b3">0.5</text>
+<line x1="70" x2="930" y1="348.9" y2="348.9" stroke="#6e7681"/>
+<text x="60" y="353.9" font-size="13" text-anchor="end" fill="#9da7b3">1</text>
+<line x1="70" x2="930" y1="298.3" y2="298.3" stroke="#30363d"/>
+<text x="60" y="303.3" font-size="13" text-anchor="end" fill="#9da7b3">1.5</text>
+<line x1="70" x2="930" y1="247.7" y2="247.7" stroke="#30363d"/>
+<text x="60" y="252.7" font-size="13" text-anchor="end" fill="#9da7b3">2</text>
+<line x1="70" x2="930" y1="197.1" y2="197.1" stroke="#30363d"/>
+<text x="60" y="202.1" font-size="13" text-anchor="end" fill="#9da7b3">2.5</text>
+<line x1="70" x2="930" y1="146.6" y2="146.6" stroke="#30363d"/>
+<text x="60" y="151.6" font-size="13" text-anchor="end" fill="#9da7b3">3</text>
+<line x1="70" x2="930" y1="96.0" y2="96.0" stroke="#30363d"/>
+<text x="60" y="101.0" font-size="13" text-anchor="end" fill="#9da7b3">3.5</text>
+<text x="117.8" y="474" font-size="13" text-anchor="middle" fill="#9da7b3">2018</text>
+<line x1="70.0" x2="70.0" y1="450" y2="456" stroke="#6e7681"/>
+<text x="213.3" y="474" font-size="13" text-anchor="middle" fill="#9da7b3">2019</text>
+<line x1="165.6" x2="165.6" y1="450" y2="456" stroke="#6e7681"/>
+<text x="308.9" y="474" font-size="13" text-anchor="middle" fill="#9da7b3">2020</text>
+<line x1="261.1" x2="261.1" y1="450" y2="456" stroke="#6e7681"/>
+<text x="404.4" y="474" font-size="13" text-anchor="middle" fill="#9da7b3">2021</text>
+<line x1="356.7" x2="356.7" y1="450" y2="456" stroke="#6e7681"/>
+<text x="500.0" y="474" font-size="13" text-anchor="middle" fill="#9da7b3">2022</text>
+<line x1="452.2" x2="452.2" y1="450" y2="456" stroke="#6e7681"/>
+<text x="595.6" y="474" font-size="13" text-anchor="middle" fill="#9da7b3">2023</text>
+<line x1="547.8" x2="547.8" y1="450" y2="456" stroke="#6e7681"/>
+<text x="691.1" y="474" font-size="13" text-anchor="middle" fill="#9da7b3">2024</text>
+<line x1="643.3" x2="643.3" y1="450" y2="456" stroke="#6e7681"/>
+<text x="786.7" y="474" font-size="13" text-anchor="middle" fill="#9da7b3">2025</text>
+<line x1="738.9" x2="738.9" y1="450" y2="456" stroke="#6e7681"/>
+<text x="882.2" y="474" font-size="13" text-anchor="middle" fill="#9da7b3">2026</text>
+<line x1="834.4" x2="834.4" y1="450" y2="456" stroke="#6e7681"/>
+<polyline points="81.9,308.0 105.8,321.9 129.7,317.3 153.6,322.0 177.5,306.3 201.4,313.6 225.3,316.9 249.2,319.1 273.1,300.7 296.9,332.0 320.8,298.3 344.7,313.5 368.6,298.3 392.5,309.4 416.4,319.2 440.3,330.4 464.2,325.8 488.1,323.4 511.9,320.8 535.8,323.6 559.7,323.4 583.6,325.4 607.5,320.4 631.4,327.4 655.3,323.8 679.2,320.4 703.1,336.1 726.9,328.8 750.8,327.6 774.7,328.3 798.6,321.2 822.5,325.5 846.4,325.0 870.3,331.0 894.2,331.1 918.1,331.7" fill="none" stroke="#9da7b3" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="81.9,281.4 105.8,313.6 129.7,261.5 153.6,341.1 177.5,324.5 201.4,336.6 225.3,343.5 249.2,291.1 273.1,295.7 296.9,103.2 320.8,336.2 344.7,300.5 368.6,361.2 392.5,347.6 416.4,350.9 440.3,335.3 464.2,375.2 488.1,325.1 511.9,323.3 535.8,264.9 559.7,299.2 583.6,311.1 607.5,335.3 631.4,243.8 655.3,285.0 679.2,302.8 703.1,289.2 726.9,276.9 750.8,294.0 774.7,279.2 798.6,279.1 822.5,274.3 846.4,287.3 870.3,270.5 894.2,281.1 918.1,278.3" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" />
+<circle cx="81.9" cy="281.4" r="3.5" fill="#257de0"/>
+<circle cx="105.8" cy="313.6" r="3.5" fill="#257de0"/>
+<circle cx="129.7" cy="261.5" r="3.5" fill="#257de0"/>
+<circle cx="153.6" cy="341.1" r="3.5" fill="#257de0"/>
+<circle cx="177.5" cy="324.5" r="3.5" fill="#257de0"/>
+<circle cx="201.4" cy="336.6" r="3.5" fill="#257de0"/>
+<circle cx="225.3" cy="343.5" r="3.5" fill="#257de0"/>
+<circle cx="249.2" cy="291.1" r="3.5" fill="#257de0"/>
+<circle cx="273.1" cy="295.7" r="3.5" fill="#257de0"/>
+<circle cx="296.9" cy="103.2" r="3.5" fill="#257de0"/>
+<circle cx="320.8" cy="336.2" r="3.5" fill="#257de0"/>
+<circle cx="344.7" cy="300.5" r="3.5" fill="#257de0"/>
+<circle cx="368.6" cy="361.2" r="3.5" fill="#257de0"/>
+<circle cx="392.5" cy="347.6" r="3.5" fill="#257de0"/>
+<circle cx="416.4" cy="350.9" r="3.5" fill="#257de0"/>
+<circle cx="440.3" cy="335.3" r="3.5" fill="#257de0"/>
+<circle cx="464.2" cy="375.2" r="3.5" fill="#257de0"/>
+<circle cx="488.1" cy="325.1" r="3.5" fill="#257de0"/>
+<circle cx="511.9" cy="323.3" r="3.5" fill="#257de0"/>
+<circle cx="535.8" cy="264.9" r="3.5" fill="#257de0"/>
+<circle cx="559.7" cy="299.2" r="3.5" fill="#257de0"/>
+<circle cx="583.6" cy="311.1" r="3.5" fill="#257de0"/>
+<circle cx="607.5" cy="335.3" r="3.5" fill="#257de0"/>
+<circle cx="631.4" cy="243.8" r="3.5" fill="#257de0"/>
+<circle cx="655.3" cy="285.0" r="3.5" fill="#257de0"/>
+<circle cx="679.2" cy="302.8" r="3.5" fill="#257de0"/>
+<circle cx="703.1" cy="289.2" r="3.5" fill="#257de0"/>
+<circle cx="726.9" cy="276.9" r="3.5" fill="#257de0"/>
+<circle cx="750.8" cy="294.0" r="3.5" fill="#257de0"/>
+<circle cx="774.7" cy="279.2" r="3.5" fill="#257de0"/>
+<circle cx="798.6" cy="279.1" r="3.5" fill="#257de0"/>
+<circle cx="822.5" cy="274.3" r="3.5" fill="#257de0"/>
+<circle cx="846.4" cy="287.3" r="3.5" fill="#257de0"/>
+<circle cx="870.3" cy="270.5" r="3.5" fill="#257de0"/>
+<circle cx="894.2" cy="281.1" r="3.5" fill="#257de0"/>
+<circle cx="918.1" cy="278.3" r="3.5" fill="#257de0"/>
+<line x1="70" x2="96" y1="499" y2="499" stroke="#257de0" stroke-width="3"/><text x="104" y="504" font-size="13" fill="#e6edf3">AED 2,000,000</text>
+<line x1="240" x2="266" y1="499" y2="499" stroke="#9da7b3" stroke-width="2" stroke-dasharray="5 4"/><text x="274" y="504" font-size="13" fill="#e6edf3">middle of the other AED 100,000 steps from 1M to 3.5M</text>
+<text x="70" y="526" font-size="12" fill="#9da7b3">Kept sales of flats and villas under the DLD procedure "Sell". Few sales a quarter before 2021 (30–100 in the two bands), so early quarters jump.</text>
+<text x="70" y="544" font-size="12" fill="#9da7b3">Taza (taza.ae) · Dubai Land Department open data · CC BY 4.0</text>
+</svg>

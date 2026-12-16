@@ -1,0 +1,13 @@
+{
+  "title": "Dubai's AED 2 million line: home sales around the Golden Visa property value, 2016 to 2026",
+  "upload_type": "dataset",
+  "description": "<p>Registered home sales in Dubai by month, kind of sale (ready or off-plan) and AED 10,000 price band, with code that tests whether sales gather just above AED 2,000,000, the property value for the UAE's 10-year Golden Visa, before and after the rule took effect on 3 October 2022. Tests: ratios of sales just above to just below at several band widths, every other round price as a placebo, a bunching estimate with bootstrap ranges, and a check by quarter. Counted by Taza (https://taza.ae) from open data of the Dubai Land Department; city counts by price only, no rows of the register.</p><p>The figures show where prices were registered, not why. The Dubai Land Department has not reviewed or endorsed them.</p>",
+  "creators": [{"name": "Taza"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["Dubai", "UAE", "Golden Visa", "bunching", "notch", "house prices", "residential property", "real estate", "Dubai Land Department", "open data"],
+  "related_identifiers": [
+    {"identifier": "https://taza-ae.github.io/dubai-golden-visa-line/", "relation": "isDocumentedBy", "resource_type": "other"}
+  ]
+}

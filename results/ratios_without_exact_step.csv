@@ -1,0 +1,3 @@
+segment,band_pct,ratio_before,ratio_after,change,change_lo,change_hi,placebos_far,placebos_far_as_high,share_of_above_at_exactly_2m_before,share_of_above_at_exactly_2m_after
+ready,5,0.6,0.8136,0.356,0.1846,0.5522,42,2,0.5028,0.4951
+offplan,5,0.6721,1.0809,0.6083,0.4682,0.7619,42,3,0.0574,0.0925

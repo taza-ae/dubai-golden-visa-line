@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="960" height="520" fill="#ffffff"/>
+<text x="70" y="34" font-size="22" font-weight="700" fill="#202122">The AED 2M step against every other AED 100,000 step</text>
+<text x="70" y="60" font-size="15" fill="#54595d">Ready homes: change in sales just above per sale just below (5% bands), Oct 2022 to Dec 2026 against 2018–2021</text>
+<line x1="70" x2="930" y1="450.0" y2="450.0" stroke="#dcdcdc"/>
+<text x="60" y="455.0" font-size="13" text-anchor="end" fill="#54595d">-60%</text>
+<line x1="70" x2="930" y1="391.0" y2="391.0" stroke="#dcdcdc"/>
+<text x="60" y="396.0" font-size="13" text-anchor="end" fill="#54595d">-40%</text>
+<line x1="70" x2="930" y1="332.0" y2="332.0" stroke="#dcdcdc"/>
+<text x="60" y="337.0" font-size="13" text-anchor="end" fill="#54595d">-20%</text>
+<line x1="70" x2="930" y1="273.0" y2="273.0" stroke="#a2a9b1"/>
+<text x="60" y="278.0" font-size="13" text-anchor="end" fill="#54595d">+0%</text>
+<line x1="70" x2="930" y1="214.0" y2="214.0" stroke="#dcdcdc"/>
+<text x="60" y="219.0" font-size="13" text-anchor="end" fill="#54595d">+20%</text>
+<line x1="70" x2="930" y1="155.0" y2="155.0" stroke="#dcdcdc"/>
+<text x="60" y="160.0" font-size="13" text-anchor="end" fill="#54595d">+40%</text>
+<line x1="70" x2="930" y1="96.0" y2="96.0" stroke="#dcdcdc"/>
+<text x="60" y="101.0" font-size="13" text-anchor="end" fill="#54595d">+60%</text>
+<text x="163.5" y="474" font-size="13" text-anchor="middle" fill="#54595d">AED 1M</text>
+<text x="350.4" y="474" font-size="13" text-anchor="middle" fill="#54595d">AED 2M</text>
+<text x="537.4" y="474" font-size="13" text-anchor="middle" fill="#54595d">AED 3M</text>
+<text x="724.3" y="474" font-size="13" text-anchor="middle" fill="#54595d">AED 4M</text>
+<text x="911.3" y="474" font-size="13" text-anchor="middle" fill="#54595d">AED 5M</text>
+<rect x="82.9" y="273.0" width="11.6" height="25.5" fill="#a2a9b1"/>
+<rect x="101.6" y="273.0" width="11.6" height="43.8" fill="#a2a9b1"/>
+<rect x="120.3" y="273.0" width="11.6" height="38.2" fill="#a2a9b1"/>
+<rect x="139.0" y="273.0" width="11.6" height="13.4" fill="#a2a9b1"/>
+<rect x="157.7" y="273.0" width="11.6" height="115.9" fill="#a2a9b1"/>
+<rect x="176.4" y="273.0" width="11.6" height="35.6" fill="#a2a9b1"/>
+<rect x="195.1" y="273.0" width="11.6" height="41.9" fill="#a2a9b1"/>
+<rect x="213.8" y="273.0" width="11.6" height="56.8" fill="#a2a9b1"/>
+<rect x="232.5" y="273.0" width="11.6" height="36.7" fill="#a2a9b1"/>
+<rect x="251.2" y="273.0" width="11.6" height="53.0" fill="#a2a9b1"/>
+<rect x="269.9" y="273.0" width="11.6" height="11.1" fill="#a2a9b1"/>
+<rect x="288.6" y="273.0" width="11.6" height="47.5" fill="#a2a9b1"/>
+<rect x="307.2" y="273.0" width="11.6" height="49.4" fill="#a2a9b1"/>
+<rect x="325.9" y="256.3" width="11.6" height="16.7" fill="#a2a9b1"/>
+<rect x="344.6" y="174.1" width="11.6" height="98.9" fill="#257de0"/>
+<rect x="363.3" y="265.4" width="11.6" height="7.6" fill="#a2a9b1"/>
+<rect x="382.0" y="273.0" width="11.6" height="0.3" fill="#a2a9b1"/>
+<rect x="400.7" y="273.0" width="11.6" height="6.3" fill="#a2a9b1"/>
+<rect x="419.4" y="265.0" width="11.6" height="8.0" fill="#a2a9b1"/>
+<rect x="438.1" y="273.0" width="11.6" height="8.7" fill="#a2a9b1"/>
+<rect x="456.8" y="235.4" width="11.6" height="37.6" fill="#a2a9b1"/>
+<rect x="475.5" y="259.4" width="11.6" height="13.6" fill="#a2a9b1"/>
+<rect x="494.2" y="246.8" width="11.6" height="26.2" fill="#a2a9b1"/>
+<rect x="512.9" y="273.0" width="11.6" height="50.9" fill="#a2a9b1"/>
+<rect x="531.6" y="273.0" width="11.6" height="14.7" fill="#a2a9b1"/>
+<rect x="550.3" y="232.0" width="11.6" height="41.0" fill="#a2a9b1"/>
+<rect x="569.0" y="266.7" width="11.6" height="6.3" fill="#a2a9b1"/>
+<rect x="587.7" y="239.0" width="11.6" height="34.0" fill="#a2a9b1"/>
+<rect x="606.4" y="273.0" width="11.6" height="9.4" fill="#a2a9b1"/>
+<rect x="625.1" y="273.0" width="11.6" height="21.4" fill="#a2a9b1"/>
+<rect x="643.8" y="202.1" width="11.6" height="70.9" fill="#a2a9b1"/>
+<rect x="662.5" y="273.0" width="11.6" height="6.0" fill="#a2a9b1"/>
+<rect x="681.2" y="273.0" width="11.6" height="33.5" fill="#a2a9b1"/>
+<rect x="699.9" y="273.0" width="11.6" height="21.7" fill="#a2a9b1"/>
+<rect x="718.6" y="273.0" width="11.6" height="0.3" fill="#a2a9b1"/>
+<rect x="737.2" y="172.6" width="11.6" height="100.4" fill="#a2a9b1"/>
+<rect x="755.9" y="210.5" width="11.6" height="62.5" fill="#a2a9b1"/>
+<rect x="774.6" y="273.0" width="11.6" height="29.0" fill="#a2a9b1"/>
+<rect x="793.3" y="273.0" width="11.6" height="18.6" fill="#a2a9b1"/>
+<rect x="812.0" y="273.0" width="11.6" height="14.5" fill="#a2a9b1"/>
+<rect x="830.7" y="255.4" width="11.6" height="17.6" fill="#a2a9b1"/>
+<rect x="849.4" y="269.3" width="11.6" height="3.7" fill="#a2a9b1"/>
+<rect x="868.1" y="246.0" width="11.6" height="27.0" fill="#a2a9b1"/>
+<rect x="886.8" y="165.8" width="11.6" height="107.2" fill="#a2a9b1"/>
+<rect x="905.5" y="273.0" width="11.6" height="75.0" fill="#a2a9b1"/>
+<text x="360.4" y="168.1" font-size="14" font-weight="700" fill="#257de0">AED 2M: +34%</text>
+<text x="70" y="498" font-size="13" fill="#202122">Grey: the other steps. Steps whose bands touch the AED 2M bands (1.9M, 2.1M) are shown but not used in the comparison.</text>
+<text x="930" y="516" font-size="12" text-anchor="end" fill="#54595d">Taza (taza.ae) · Dubai Land Department open data · CC BY 4.0</text>
+</svg>

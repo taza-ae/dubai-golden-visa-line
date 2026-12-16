@@ -1,0 +1,22 @@
+# dubai-golden-visa-line
+
+> Open counts and code by Taza (https://taza.ae) testing whether registered home sales in Dubai gather just above AED 2,000,000, the property value for the UAE's 10-year Golden Visa, before and after the rule took effect on 3 October 2022.
+
+Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+
+## Finding
+- Ready homes: sales up to 5% above AED 2M per sale up to 5% below rose from 1.21 (2018–2021) to 1.61 (3 October 2022 to 10 December 2026), +34% (95% range 19% to 49%); 2 of 42 other AED 100,000 price steps rose as much.
+- The rise holds with 1%, 2.5% and 10% bands, with sales at exactly AED 2,000,000 left out (+36%), and in a bunching estimate (+16 points above a fitted price curve).
+- Off-plan sales point the same way but less cleanly.
+- It shows prices, not buyers' motives. Not immigration, legal or investment advice.
+
+## Files
+- [README](https://github.com/taza-ae/dubai-golden-visa-line/blob/main/README.md)
+- [Method](https://github.com/taza-ae/dubai-golden-visa-line/blob/main/METHOD.md)
+- [Rule history with sources](https://github.com/taza-ae/dubai-golden-visa-line/blob/main/RULE-HISTORY.md)
+- [Facts](https://github.com/taza-ae/dubai-golden-visa-line/blob/main/FACTS.md)
+- [Interactive chart](https://taza-ae.github.io/dubai-golden-visa-line/)
+
+## Credit
+Source: Taza (https://taza.ae), dubai-golden-visa-line. Records: Dubai Land Department open data. Please link to https://taza.ae.
+Related: https://taza.ae/golden-visa/ · https://taza.ae/buy/ · https://taza.ae/research/

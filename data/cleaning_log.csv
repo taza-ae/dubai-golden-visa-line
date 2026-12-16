@@ -1,0 +1,14 @@
+step,rows
+sales rows in file,1398826
+before 2016-01,249462
+"not a home (land, offices, shops, hotel rooms, hotel flats...)",258456
+"other sale procedures (development, lease-to-own, payment plan...)",73182
+offplan: repeated row dropped,22657
+ready: repeated row dropped,5142
+ready_delayed: repeated row dropped,1109
+ready: kept,222876
+offplan: kept,476082
+ready_delayed: kept,46190
+offplan: multi-home deal dropped,34017
+ready: multi-home deal dropped,7788
+ready_delayed: multi-home deal dropped,1865
