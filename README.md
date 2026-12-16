@@ -24,7 +24,8 @@ Taza is a Dubai company that makes a free map of Dubai homes and publishes open 
   prices from AED 600k to 5M, between 0 and 2 rose as much, depending on the band.
 - **The timing matches the rule.** From the first quarter of 2021 to the third quarter of 2022 the quarterly ratio (5% bands)
   sat between 0.74 and 1.25, at or under the middle of the other price steps. From the fourth quarter of 2022, when the rule
-  took effect, it was above that middle in 16 of 17 quarters. The announcement in April 2022 alone did not move it.
+  took effect, it was above that middle in 16 of 17 quarters. The announcement in April 2022 alone did not move it. In
+  2018–2020 the picture was mixed: above the middle in 7 of 12 quarters, on 30 to 100 sales a quarter.
 - **It is not only the round number.** About half of the "just above" sales are at exactly AED 2,000,000, both before and
   after. With those left out, the rise is still 36% (95% range 18% to 55%).
 - **A smooth-curve (bunching) estimate is smaller.** Against a curve fitted to sales on either side, ready-home sales in the 5%

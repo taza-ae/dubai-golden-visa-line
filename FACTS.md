@@ -8,7 +8,7 @@ Ten one-line facts, each with its period and source. Source of the records: Duba
 3. The rise at AED 2M, 34% (95% range 19% to 49%), was matched by 2 of 42 other AED 100,000 price steps from AED 600k to 5M, 2018–2021 against October 2022 to December 2026.
 4. With sales at exactly AED 2,000,000 left out, the rise at the line is still 36% (ready homes, same periods).
 5. About half of ready-home sales in the 5% band above AED 2M were at exactly AED 2,000,000, both in 2018–2021 and since October 2022.
-6. From the fourth quarter of 2022 the ready-home ratio was above the middle of other price steps in 16 of 17 quarters; from 2021 to the third quarter of 2022 it was at or below it in every quarter.
+6. From the fourth quarter of 2022 the ready-home ratio was above the middle of other price steps in 16 of 17 quarters; in 2018–2022 before that, in 7 of 19.
 7. A bunching estimate puts ready-home sales in the 5% band above AED 2M at 16% more than a smooth price curve predicts since October 2022 (95% range 11% to 22%), against about 0% in 2018–2021.
 8. Off-plan sales up to 5% above AED 2M against 5% below went from 0.71 (2018–2021) to 1.19 (October 2022 to December 2026).
 9. The AED 2M property route for the UAE's 10-year Golden Visa was approved on 18 April 2022 and took effect on 3 October 2022 (Dubai Media Office; press reports of the residency authority's announcement).
