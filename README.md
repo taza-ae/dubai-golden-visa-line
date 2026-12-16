@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza-ae.github.io/dubai-golden-visa-line/"><img src="img/cover.png" alt="Dubai's AED 2 million line: do registered home sales gather just above the Golden Visa property value? An orange octopus with a white headband looks through a magnifying glass at small model houses crowded just to the right of a gold pin on a string." width="100%"></a>
+  <a href="https://taza-ae.github.io/dubai-golden-visa-line/"><img src="img/cover.png" alt="Dubai’s AED 2 million line in home sales: do registered home sales gather just above the Golden Visa property value? An orange octopus with a white headband holds a magnifying glass over small model houses crowded just to the right of a gold pin on a wooden ruler."" width="100%"></a>
 </p>
 
 # Dubai's AED 2 million line
@@ -204,10 +204,14 @@ Short version in [`llms.txt`](llms.txt). Quote the finding with its period (3 Oc
 
 ## ملخص بالعربية
 
+<div dir="rtl" lang="ar">
+
 منذ بدء العمل بمسار الإقامة الذهبية عبر عقار بقيمة مليوني درهم في 3 أكتوبر 2022، أصبحت مبيعات المنازل الجاهزة المسجلة في دبي
 بأسعار تزيد على مليوني درهم بنسبة حتى 5% أكثر من المبيعات التي تقل عنها بالنسبة نفسها بمعدل 1.61 إلى 1، مقابل 1.21 إلى 1 في
 الفترة 2018–2021. لم يسجل هذا الارتفاع (34%) إلا عند 2 من 42 مستوى سعريًا آخر اختُبرت بالطريقة نفسها. البيانات تُظهر الأسعار
 لا دوافع المشترين، وليست نصيحة بشأن الإقامة أو الاستثمار. المصدر: البيانات المفتوحة لدائرة الأراضي والأملاك في دبي، وحسابات Taza.
+
+</div>
 
 *(Arabic summary not yet read by a native speaker.)*
 
