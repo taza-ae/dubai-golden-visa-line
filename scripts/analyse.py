@@ -251,5 +251,7 @@ write("bunching.csv", [{k: v for k, v in r.items()} for r in bunch_rows])
 write("bunching_placebos.csv", bunch_placebo)
 write("by_quarter.csv", quarter_rows)
 write("bunching_by_year.csv", year_rows)
-json.dump(dict(periods=PERIODS, ratios=ratio_rows, bunching=bunch_rows), open(os.path.join(OUT, "results.json"), "w"), indent=1, default=float)
+def r4(rows):   # 4 decimals, as in the CSVs, so the file is the same on every Python version
+    return [{k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()} for r in rows]
+json.dump(dict(periods=PERIODS, ratios=r4(ratio_rows), bunching=r4(bunch_rows)), open(os.path.join(OUT, "results.json"), "w"), indent=1, default=float)
 print("done")
