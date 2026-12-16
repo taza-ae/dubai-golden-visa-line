@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza-ae.github.io/dubai-golden-visa-line/"><img src="img/cover.png" alt="Dubai’s AED 2 million line in home sales: do registered home sales gather just above the Golden Visa property value? An orange octopus with a white headband holds a magnifying glass over small model houses crowded just to the right of a gold pin on a wooden ruler."" width="100%"></a>
+  <a href="https://taza-ae.github.io/dubai-golden-visa-line/"><img src="img/cover.png" alt="Dubai’s AED 2 million line in home sales: do registered home sales gather just above the Golden Visa property value? An orange octopus with a white headband holds a magnifying glass over small model houses crowded just to the right of a gold pin on a wooden ruler." width="100%"></a>
 </p>
 
 # Dubai's AED 2 million line

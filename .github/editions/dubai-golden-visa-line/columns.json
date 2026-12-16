@@ -1,0 +1,176 @@
+{
+ "sales_by_price_month.csv": {
+  "description": "Kept registered Dubai home sales by month, kind of sale and AED 10,000 price band, AED 400,000 to 6,000,000, January 2016 to December 2026. Rows with no sales are left out.",
+  "columns": {
+   "month": "Month of the registration date, YYYY-MM",
+   "segment": "Kind of sale: ready (DLD procedure Sell), offplan (Sell - Pre registration) or ready_delayed (Delayed Sell, kept apart as a check)",
+   "band_from_aed": "Lower edge of the price band, AED, included",
+   "band_to_aed": "Upper edge of the price band, AED, not included",
+   "sales": "Kept sales with a registered value in the band",
+   "sales_at_band_from": "Of those, sales registered at exactly band_from_aed"
+  }
+ },
+ "cleaning_log.csv": {
+  "description": "How many register rows each cleaning step dropped or kept (see METHOD.md)",
+  "columns": {
+   "step": "Cleaning step, as in METHOD.md",
+   "rows": "Rows dropped or kept at that step"
+  }
+ },
+ "ratios.csv": {
+  "description": "Test 1 at AED 2M: sales just above against just below, before and after the October 2022 rule, by kind of sale and band width, with placebo steps",
+  "columns": {
+   "segment": "Kind of sale: ready (DLD procedure Sell), offplan (Sell - Pre registration) or ready_delayed (Delayed Sell, kept apart as a check)",
+   "band_pct": "Band on each side of AED 2M, percent of AED 2M",
+   "band_aed": "The same band in AED, rounded to AED 10,000",
+   "above_before": "Sales just above AED 2M, 2018 to 2021",
+   "above_after": "Sales just above AED 2M, October 2022 to December 2026",
+   "below_before": "Sales just below AED 2M, 2018 to 2021",
+   "below_after": "Sales just below AED 2M, October 2022 to December 2026",
+   "ratio_before": "Sales above / sales below, 2018 to 2021",
+   "ratio_after": "Sales above / sales below, October 2022 to December 2026",
+   "change": "ratio_after / ratio_before - 1",
+   "change_lo": "Lower end of the 95% range of change",
+   "change_hi": "Upper end of the 95% range of change",
+   "placebos": "Other AED 100,000 steps from 600k to 5M with enough sales",
+   "placebos_as_high": "Of those, steps whose change was at least as large",
+   "placebos_far": "Placebo steps whose bands do not touch the AED 2M bands",
+   "placebos_far_as_high": "Of those, steps whose change was at least as large",
+   "perm_p": "(placebos_far_as_high + 1) / (placebos_far + 1)",
+   "placebo_median_change": "Median change among placebos_far"
+  }
+ },
+ "ratio_placebos.csv": {
+  "description": "Test 1 at every other AED 100,000 step from 600k to 5M",
+  "columns": {
+   "segment": "Kind of sale: ready (DLD procedure Sell), offplan (Sell - Pre registration) or ready_delayed (Delayed Sell, kept apart as a check)",
+   "band_pct": "Band on each side of the step, percent of the step",
+   "step_aed": "The price step, AED",
+   "ratio_before": "Sales above / below the step, 2018 to 2021",
+   "ratio_after": "Sales above / below the step, October 2022 to December 2026",
+   "change": "ratio_after / ratio_before - 1"
+  }
+ },
+ "ratios_without_exact_step.csv": {
+  "description": "Test 1 with 5% bands and sales at exactly the step price left out",
+  "columns": {
+   "segment": "Kind of sale: ready (DLD procedure Sell), offplan (Sell - Pre registration) or ready_delayed (Delayed Sell, kept apart as a check)",
+   "band_pct": "Band on each side, percent of AED 2M",
+   "ratio_before": "Above / below without sales at exactly the step, 2018 to 2021",
+   "ratio_after": "Above / below without sales at exactly the step, October 2022 to December 2026",
+   "change": "ratio_after / ratio_before - 1",
+   "change_lo": "Lower end of the 95% range",
+   "change_hi": "Upper end of the 95% range",
+   "placebos_far": "Placebo steps whose bands do not touch the AED 2M bands",
+   "placebos_far_as_high": "Of those, steps whose change was at least as large",
+   "share_of_above_at_exactly_2m_before": "Share of just-above sales registered at exactly AED 2,000,000, 2018 to 2021",
+   "share_of_above_at_exactly_2m_after": "Same share, October 2022 to December 2026"
+  }
+ },
+ "bunching.csv": {
+  "description": "Test 2 at AED 2M: bunching estimate against a fitted price curve, by kind of sale, left-out window and polynomial degree",
+  "columns": {
+   "segment": "Kind of sale: ready (DLD procedure Sell), offplan (Sell - Pre registration) or ready_delayed (Delayed Sell, kept apart as a check)",
+   "window_pct": "Left-out window on each side of AED 2M, percent",
+   "degree": "Degree of the polynomial fitted to the price distribution",
+   "excess_above_before": "Sales / fitted curve - 1 in the left-out bands above AED 2M, 2018 to 2021",
+   "excess_above_lo_before": "Lower end of its 95% range, 2018 to 2021",
+   "excess_above_hi_before": "Upper end of its 95% range, 2018 to 2021",
+   "excess_below_before": "Sales / fitted curve - 1 in the left-out bands below AED 2M, 2018 to 2021",
+   "excess_below_lo_before": "Lower end of its 95% range, 2018 to 2021",
+   "excess_below_hi_before": "Upper end of its 95% range, 2018 to 2021",
+   "extra_sales_above_before": "Sales minus curve above AED 2M, in sales, 2018 to 2021",
+   "extra_sales_below_before": "Sales minus curve below AED 2M, in sales, 2018 to 2021",
+   "n_window_before": "Sales in the fitted range, 2018 to 2021",
+   "excess_above_after": "Sales / fitted curve - 1 in the left-out bands above AED 2M, October 2022 to December 2026",
+   "excess_above_lo_after": "Lower end of its 95% range, October 2022 to December 2026",
+   "excess_above_hi_after": "Upper end of its 95% range, October 2022 to December 2026",
+   "excess_below_after": "Sales / fitted curve - 1 in the left-out bands below AED 2M, October 2022 to December 2026",
+   "excess_below_lo_after": "Lower end of its 95% range, October 2022 to December 2026",
+   "excess_below_hi_after": "Upper end of its 95% range, October 2022 to December 2026",
+   "extra_sales_above_after": "Sales minus curve above AED 2M, in sales, October 2022 to December 2026",
+   "extra_sales_below_after": "Sales minus curve below AED 2M, in sales, October 2022 to December 2026",
+   "n_window_after": "Sales in the fitted range, October 2022 to December 2026",
+   "change": "excess_above after minus before",
+   "change_lo": "Lower end of the 95% range of change",
+   "change_hi": "Upper end of the 95% range of change"
+  }
+ },
+ "bunching_placebos.csv": {
+  "description": "Test 2 (5% window, degree 5) at every other AED 100,000 step",
+  "columns": {
+   "segment": "Kind of sale: ready (DLD procedure Sell), offplan (Sell - Pre registration) or ready_delayed (Delayed Sell, kept apart as a check)",
+   "step_aed": "The price step, AED",
+   "excess_above_before": "Excess above the step, 2018 to 2021",
+   "excess_above_after": "Excess above the step, October 2022 to December 2026",
+   "change": "excess_above_after minus excess_above_before",
+   "n_before": "Sales in the fitted range, 2018 to 2021",
+   "n_after": "Sales in the fitted range, October 2022 to December 2026"
+  }
+ },
+ "by_quarter.csv": {
+  "description": "Test 3: sales above and below AED 2M by quarter, against the median of other steps from AED 1M to 3.5M",
+  "columns": {
+   "segment": "Kind of sale: ready (DLD procedure Sell), offplan (Sell - Pre registration) or ready_delayed (Delayed Sell, kept apart as a check)",
+   "quarter": "Quarter, YYYYQn",
+   "above_2.5pct": "Sales up to 2.5% above AED 2M",
+   "below_2.5pct": "Sales up to 2.5% below AED 2M",
+   "ratio_2.5pct": "Above / below, 2.5% bands",
+   "placebo_median_ratio_2.5pct": "Median ratio at other steps from AED 1M to 3.5M, 2.5% bands",
+   "above_5pct": "Sales up to 5% above AED 2M",
+   "below_5pct": "Sales up to 5% below AED 2M",
+   "ratio_5pct": "Above / below, 5% bands",
+   "placebo_median_ratio_5pct": "Median ratio at other steps from AED 1M to 3.5M, 5% bands",
+   "sales_exactly_2m": "Sales registered at exactly AED 2,000,000",
+   "sales_within_5pct": "Sales within 5% of AED 2M on either side"
+  }
+ },
+ "bunching_by_year.csv": {
+  "description": "Test 2 for each year at AED 2M, with the spread of the same estimate at other steps",
+  "columns": {
+   "segment": "Kind of sale: ready (DLD procedure Sell), offplan (Sell - Pre registration) or ready_delayed (Delayed Sell, kept apart as a check)",
+   "year": "Registration year",
+   "excess_above": "Sales / fitted curve - 1 just above AED 2M",
+   "lo": "Lower end of its 95% range",
+   "hi": "Upper end of its 95% range",
+   "excess_below": "Sales / fitted curve - 1 just below AED 2M",
+   "n_window": "Sales in the fitted range",
+   "placebo_p25": "25th percentile of excess_above at other steps from AED 1M to 3.5M, same year",
+   "placebo_median": "Median of the same",
+   "placebo_p75": "75th percentile of the same"
+  }
+ },
+ "second_count.csv": {
+  "description": "Counts from the second, independently written script (SQLite) used to check the main counts",
+  "columns": {
+   "segment": "Kind of sale: ready or offplan",
+   "period": "before (2018 to 2021), between (January to September 2022) or after (October 2022 to December 2026)",
+   "band": "Price band around AED 2M, b2m_above5 = up to 5% above AED 2M, b2m_below2_5 = up to 2.5% below, b2m_exact = at exactly AED 2,000,000; b1_5m and b3m are the same at AED 1.5M and 3M; total = all kept sales",
+   "sales": "Kept sales in that band and period"
+  }
+ },
+ "CHANGELOG.md": {
+  "description": "Changes by release"
+ },
+ "CITATION.cff": {
+  "description": "How to cite this dataset"
+ },
+ "DATA-DICTIONARY.md": {
+  "description": "Every file and column explained"
+ },
+ "FACTS.md": {
+  "description": "Short facts with their figures"
+ },
+ "LICENSE.md": {
+  "description": "Licences: CC BY 4.0 for data and results, MIT for code, Dubai Open Data Licence for the records"
+ },
+ "METHOD.md": {
+  "description": "Which sales are kept, the three tests and their settings"
+ },
+ "NOTICE": {
+  "description": "Source and credit notice"
+ },
+ "RULE-HISTORY.md": {
+  "description": "History of the Golden Visa property rule with official and press sources"
+ }
+}
