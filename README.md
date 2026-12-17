@@ -162,7 +162,8 @@ other round price, and with sales at exactly AED 2,000,000 left out.
 
 ## Also on
 
-Hugging Face and Kaggle editions are prepared in `.github/editions/` and are published with the first release.
+[Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-golden-visa-line) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-golden-visa-line)
 
 ## More open data from Taza
 
