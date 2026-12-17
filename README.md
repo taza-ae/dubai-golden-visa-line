@@ -166,11 +166,15 @@ Hugging Face and Kaggle editions are prepared in `.github/editions/` and are pub
 
 ## More open data from Taza
 
-- [dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields): Dubai rental yields before and after the service charge
-- [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules): fees, rules and their official sources
-- [dubai-open-property-data](https://github.com/taza-ae/dubai-open-property-data): a field guide to the Dubai Land Department files
-- [dubai-property-codes](https://github.com/taza-ae/dubai-property-codes): what the codes in those files mean
-- The whole library: [github.com/taza-ae](https://github.com/taza-ae)
+- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
+  increases, Ejari and the Golden Visa as data, each with its official source
+- [Dubai homes pipeline](https://github.com/taza-ae/dubai-homes-pipeline): homes due and homes finished by year,
+  city totals from the projects register
+- [Dubai's official price and rent indices](https://github.com/taza-ae/dubai-official-indices): the published home
+  price and rent indices in one tidy table
+- [Buying a home in Dubai, compared](https://github.com/taza-ae/buying-in-dubai-compared): taxes and fees to buy,
+  hold, let and sell in Dubai and eight other places, with a calculator
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On taza.ae: [Golden Visa through property](https://taza.ae/golden-visa/) · [Buying and investing in Dubai](https://taza.ae/buy/) · [How we count](https://taza.ae/research/)
 
