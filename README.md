@@ -4,6 +4,8 @@
 
 # Dubai's AED 2 million line
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25318885.svg)](https://doi.org/10.5281/zenodo.25318885)
+
 Open counts and code that test whether registered home sales in Dubai gather just above **AED 2,000,000**, the property value
 that lets an owner apply for the UAE's 10-year Golden Visa, and whether that changed when the rule took effect.
 
@@ -162,6 +164,7 @@ other round price, and with sales at exactly AED 2,000,000 left out.
 
 ## Also on
 
+[Zenodo](https://doi.org/10.5281/zenodo.25318885) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-golden-visa-line) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-golden-visa-line)
 
@@ -182,7 +185,7 @@ On taza.ae: [Golden Visa through property](https://taza.ae/golden-visa/) · [Buy
 ## How to cite
 
 > Taza, "Dubai's AED 2 million line: home sales around the Golden Visa property value, 2016 to 2026", December 2026,
-> https://github.com/taza-ae/dubai-golden-visa-line. Source of the records: Dubai Land Department open data.
+> https://github.com/taza-ae/dubai-golden-visa-line, https://doi.org/10.5281/zenodo.25318885. Source of the records: Dubai Land Department open data.
 
 ```bibtex
 @misc{taza_dubai_golden_visa_line,
@@ -191,6 +194,7 @@ On taza.ae: [Golden Visa through property](https://taza.ae/golden-visa/) · [Buy
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-golden-visa-line}},
+  doi          = {10.5281/zenodo.25318885},
   note         = {Source of the records: Dubai Land Department open data}
 }
 ```
