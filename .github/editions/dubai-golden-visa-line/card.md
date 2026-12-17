@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://taza-ae.github.io/dubai-golden-visa-line/"><img src="img/quarters-light.svg" alt="Ready-home sales in Dubai just above AED 2M per sale just below, by quarter, 2018 to 2026." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai's AED 2 million line
@@ -13,6 +15,7 @@ outnumbered those up to 5% below by 1.61 to 1, up from 1.21 to 1 in 2018–2021;
 as much. It shows where prices were registered, not why. Not immigration or investment advice.
 
 [Interactive chart](https://taza-ae.github.io/dubai-golden-visa-line/) · [GitHub]({{GITHUB_URL}}) · [Golden Visa through property on taza.ae](https://taza.ae/golden-visa/) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-golden-visa-line)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-golden-visa-line)<!--/kaggle-->
 
 ## This edition
@@ -50,3 +53,17 @@ counts = load_dataset("{{HF_ID}}/dubai-golden-visa-line", "sales_by_price_month"
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 Questions and corrections: [open an issue on GitHub]({{GITHUB_URL}}/issues) or write to info@taza.ae.
+
+To cite: Taza, "Dubai's AED 2 million line: home sales around the Golden Visa property value",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_dubai_golden_visa_line,
+  author       = {{Taza}},
+  title        = {Dubai's AED 2 million line: home sales around the Golden Visa property value},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-golden-visa-line}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), dubai-golden-visa-line}
+}
+```

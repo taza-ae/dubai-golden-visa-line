@@ -68,6 +68,7 @@
     "asia"
   ],
   "notebook_title": "Dubai's AED 2M line: starter notebook",
+  "update_frequency": "annually",
   "sources": "Dubai Land Department open register of property transactions, published on the Dubai Data portal under the Dubai Open Data Licence. The visa rule and its dates come from UAE government pages.",
   "credit_line": "Source: Taza (https://taza.ae), dubai-golden-visa-line",
   "notebook_tags": [
