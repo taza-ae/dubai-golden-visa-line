@@ -17,7 +17,7 @@ tested the same way. Source: Dubai Land Department open data, counted by Taza.
 **[Try the band width yourself](https://taza-ae.github.io/dubai-golden-visa-line/)** · [Counts](data/sales_by_price_month.csv) · [Results](results/) · [Method](METHOD.md) · [Rule history](RULE-HISTORY.md) · [Facts](FACTS.md) · [How to cite](#how-to-cite)
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
-[taza.ae](https://taza.ae/)
+[taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-golden-visa-line&utm_content=readme)
 
 ## The finding, at the strength the data allows
 
@@ -143,7 +143,7 @@ around the line left out, uncertainty by bootstrap); and the ratio by quarter. F
 ## Taza's own interest
 
 Taza helps people let, buy and sell homes in Dubai and helps owners with Golden Visa files through property
-([taza.ae/golden-visa](https://taza.ae/golden-visa/)). That is a reason to show the counts and the code, including the tests
+([taza.ae/golden-visa](https://taza.ae/golden-visa/?utm_source=github&utm_medium=referral&utm_campaign=dubai-golden-visa-line&utm_content=readme)). That is a reason to show the counts and the code, including the tests
 that weaken the result, so anyone can check them.
 
 ## FAQ
@@ -178,9 +178,9 @@ other round price, and with sales at exactly AED 2,000,000 left out.
   price and rent indices in one tidy table
 - [Buying a home in Dubai, compared](https://github.com/taza-ae/buying-in-dubai-compared): taxes and fees to buy,
   hold, let and sell in Dubai and eight other places, with a calculator
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-golden-visa-line&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-On taza.ae: [Golden Visa through property](https://taza.ae/golden-visa/) · [Buying and investing in Dubai](https://taza.ae/buy/) · [How we count](https://taza.ae/research/)
+On taza.ae: [Golden Visa through property](https://taza.ae/golden-visa/?utm_source=github&utm_medium=referral&utm_campaign=dubai-golden-visa-line&utm_content=readme) · [Buying and investing in Dubai](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=dubai-golden-visa-line&utm_content=readme) · [How we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=dubai-golden-visa-line&utm_content=readme)
 
 ## How to cite
 
