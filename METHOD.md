@@ -40,8 +40,8 @@ under the Dubai Open Data Licence. Sales are rows with `trans_group_en` "Sales".
 | Homes only | flats and stacked townhouses (`property_type_en` Unit) and villas with residential use. Land, offices, shops, hotel rooms and hotel apartments are left out | −258,456 |
 | From 2016 | registration date on or after 1 January 2016 | −249,462 |
 | Price | registered value above zero | 0 |
-| Repeated rows | rows equal in date, procedure, DLD area, project number, building name, size, rooms, sub-type and value, differing only in transaction id, count once | −28,908 |
-| Multi-home deals | rows of one kind of sale on one day in one project (or building, or DLD area for villas outside a registered project) that share the same registered value are dropped as a group: the value is usually the total of a deal, not the price of one home | −43,670 |
+| Repeated rows | a sale written in the register more than once counts once | −28,908 |
+| Multi-home deals | sales of several homes registered with one common price are left out: that price is usually the total of a deal, not the price of one home | −43,670 |
 | Kept | ready 222,876 · off-plan 476,082 · delayed sell 46,190 | 745,148 |
 
 Why "Delayed Sell" is apart: it registers the title of a home at handover for a sale agreed earlier, so its date is not the
@@ -95,9 +95,8 @@ AED 1M to 3.5M in the same quarter (`results/by_quarter.csv`), and the bunching 
 
 `scripts/check_counts.py` was written from a written description of the rules only, without reading `build_counts.py`, and does
 every step in SQL (SQLite). It counts the AED 2M, 1.5M and 3M bands for each kind of sale and period. The two scripts agree on all
-81 cells. The second count also found a fault in the first version of the multi-home rule (villas with neither a project number
-nor a building name were grouped across the whole city); both scripts were corrected the same way, and that changed 301 ready
-sales.
+81 cells. The second count also found a fault in the first version of the multi-home step; both scripts were corrected the same
+way, and that changed 301 ready sales.
 
 ## Not done
 

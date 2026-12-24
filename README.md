@@ -124,9 +124,9 @@ No row of the register, no building, project or area is published: only counts b
 ## Method in short
 
 Sales come from the Dubai Land Department's open transactions register (file of 11 December 2026). Kept: flats and villas
-sold under "Sell" (ready) or "Sell - Pre registration" (off-plan), from 2016. Dropped: rows repeated in every field but the
-id (28,908), and groups of several homes sharing one registered price on one day in one project, whose price is not one home's
-(43,670). "Delayed Sell" registrations are kept apart and tested as a check. Three tests: the ratio of sales just above to just
+sold under "Sell" (ready) or "Sell - Pre registration" (off-plan), from 2016. Dropped: repeated
+records of one sale (28,908), and deals of several homes registered with one common price, which is not one home's (43,670).
+"Delayed Sell" registrations are kept apart and tested as a check. Three tests: the ratio of sales just above to just
 below, against every other AED 100,000 step; a bunching estimate (a smooth curve with round-price effects, fitted with the area
 around the line left out, uncertainty by bootstrap); and the ratio by quarter. Full detail in [METHOD.md](METHOD.md).
 

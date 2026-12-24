@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 (25 December 2026)
+
+No change in the data or the results.
+
+- `METHOD.md` and the README describe which sales are kept in general terms. The steps and their row counts stay.
+
 ## 1.1.0 (24 December 2026)
 
 - The counts are now by quarter instead of by month: `data/sales_by_price_quarter.csv` replaces
