@@ -1,4 +1,4 @@
-"""Every result in this repo, computed from data/sales_by_price_month.csv only (no DLD file needed).
+"""Every result in this repo, computed from the counts in data/ only (no DLD file needed).
 
 Writes results/*.csv and results/results.json. Usage: python scripts/analyse.py
 Pure Python 3.8+, no packages. Random draws use a fixed seed, so results repeat exactly.
@@ -6,17 +6,17 @@ Pure Python 3.8+, no packages. Random draws use a fixed seed, so results repeat 
 import csv, json, math, os, random, statistics, collections, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ARGS = dict(zip(sys.argv[1::2], sys.argv[2::2]))     # optional: --data FILE --out DIR --before 2018-01:2021-12 --merge-delayed 1
-DATA = ARGS.get("--data", os.path.join(HERE, "..", "data", "sales_by_price_month.csv"))
+ARGS = dict(zip(sys.argv[1::2], sys.argv[2::2]))     # optional: --data DIR --out DIR --before 2018-Q1:2021-Q4 --merge-delayed 1
+DATA = ARGS.get("--data", os.path.join(HERE, "..", "data"))
 OUT = ARGS.get("--out", os.path.join(HERE, "..", "results"))
 STEP = 10_000
 LINE = 2_000_000
 
-# Periods. AFTER starts in the month the AED 2M property route for the 10-year visa took effect (see METHOD.md).
+# Periods, in quarters. AFTER starts in the quarter whose first month is the one the AED 2M property route for the 10-year visa took effect (see METHOD.md).
 PERIODS = {
-    "before": ("2018-01", "2021-12"),
-    "between": ("2022-01", "2022-09"),
-    "after": ("2022-10", "2026-12"),
+    "before": ("2018-Q1", "2021-Q4"),
+    "between": ("2022-Q1", "2022-Q3"),
+    "after": ("2022-Q4", "2026-Q4"),
 }
 if "--before" in ARGS:
     PERIODS["before"] = tuple(ARGS["--before"].split(":"))
@@ -27,20 +27,25 @@ BOOT = 200
 random.seed(20221003)
 
 # ---------- load ----------
-H = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))   # H[seg][month][band] = sales
-X = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))   # sales at exactly the band start
-for r in csv.DictReader(open(DATA)):
-    if ARGS.get("--merge-delayed") == "1" and r["segment"] == "ready_delayed":
-        r["segment"] = "ready"
-    H[r["segment"]][r["month"]][int(r["band_from_aed"])] += int(r["sales"])
-    X[r["segment"]][r["month"]][int(r["band_from_aed"])] += int(r["sales_at_band_from"])
+H = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))   # H[seg][quarter][band] = sales
+def kind(r):
+    return "ready" if ARGS.get("--merge-delayed") == "1" and r["segment"] == "ready_delayed" else r["segment"]
+for r in csv.DictReader(open(os.path.join(DATA, "sales_by_price_quarter.csv"))):
+    H[kind(r)][r["quarter"]][int(r["band_from_aed"])] += int(r["sales"])
+# sales at exactly a round price: at every AED 100,000 step for the two main periods, at AED 2M for every quarter
+EXACT_STEP = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))   # [seg][period][price]
+for r in csv.DictReader(open(os.path.join(DATA, "sales_at_round_prices.csv"))):
+    EXACT_STEP[r["segment"]][r["period"]][int(r["price_aed"])] += int(r["sales"])
+EXACT_2M = collections.Counter()                                                             # [seg, quarter]
+for r in csv.DictReader(open(os.path.join(DATA, "sales_at_exactly_2m.csv"))):
+    EXACT_2M[(kind(r), r["quarter"])] += int(r["sales"])
 
-def months(a, b):
+def span(a, b):
     return lambda m: a <= m <= b
 
-def hist(seg, keep, src=H):
+def hist(seg, keep):
     c = collections.Counter()
-    for m, h in src[seg].items():
+    for m, h in H[seg].items():
         if keep(m):
             c.update(h)
     return c
@@ -68,7 +73,7 @@ def ratio_change(h0, h1, L, w):
 
 ratio_rows, placebo_rows = [], []
 SEGS = [s for s in SEGS if s in H]
-P = {s: {p: hist(s, months(*PERIODS[p])) for p in PERIODS} for s in SEGS}
+P = {s: {p: hist(s, span(*PERIODS[p])) for p in PERIODS} for s in SEGS}
 for s in SEGS:
     for w in BANDS:
         main = ratio_change(P[s]["before"], P[s]["after"], LINE, w)
@@ -86,9 +91,10 @@ for s in SEGS:
                                      ratio_after=v["ratio_after"], change=v["change"]))
 
 # ---------- 1b. same, leaving out sales at exactly the step price (is it only the round-number heap?) ----------
-PX = {s: {p: hist(s, months(*PERIODS[p]), X) for p in PERIODS} for s in SEGS}
+PX = EXACT_STEP
 noexact_rows = []
-for s in ["ready", "offplan"]:
+# the round-price counts exist for the main periods and kinds of sale only, so a changed run leaves this check out
+for s in ([] if "--before" in ARGS or "--merge-delayed" in ARGS else ["ready", "offplan"]):
     w = 0.05
     def chg(L):
         h0 = P[s]["before"].copy(); h0[L] -= PX[s]["before"][L]
@@ -196,15 +202,11 @@ for s in ["ready", "offplan"]:
                                       n_before=r0["n_window"], n_after=r1["n_window"]))
 
 # ---------- 3. by quarter and by year ----------
-def q(m):
-    return m[:4] + "-Q" + str((int(m[5:7]) - 1) // 3 + 1)
-
 quarter_rows = []
 for s in SEGS:
-    qs = sorted({q(m) for m in H[s] if m >= "2016-01"})
+    qs = sorted(H[s])
     for qq in qs:
-        h = hist(s, lambda m, qq=qq: q(m) == qq)
-        hx = hist(s, lambda m, qq=qq: q(m) == qq, X)
+        h = hist(s, lambda m, qq=qq: m == qq)
         row = dict(segment=s, quarter=qq)
         for w in (0.025, 0.05):
             a, b = above_below(h, LINE, w)
@@ -213,7 +215,7 @@ for s in SEGS:
             pr = [above_below(h, L, w) for L in PLACEBOS if abs(L - LINE) >= 2 * nb(LINE, w) * STEP and 1_000_000 <= L <= 3_500_000]
             pr = [a2 / b2 for a2, b2 in pr if b2 >= 10 and a2 >= 1]
             row[f"placebo_median_ratio_{w*100:g}pct"] = round(statistics.median(pr), 3) if pr else None
-        row["sales_exactly_2m"] = hx[LINE]
+        row["sales_exactly_2m"] = EXACT_2M[(s, qq)]
         row["sales_within_5pct"] = sum(h[b] for b in range(1_900_000, 2_100_000, STEP))
         quarter_rows.append(row)
 

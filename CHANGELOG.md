@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0 (24 December 2026)
+
+- The counts are now by quarter instead of by month: `data/sales_by_price_quarter.csv` replaces
+  `data/sales_by_price_month.csv`. A month and a narrow band often held a single sale, with its exact price beside it.
+- The number of sales at an exact price is kept only where the tests need it: `data/sales_at_round_prices.csv` and
+  `data/sales_at_exactly_2m.csv`.
+- No result changed: every table in `results/` is computed from the new files and comes out the same to the last digit.
+
 ## 1.0.2 (December 2026)
 
 - First release archived on Zenodo, with a DOI. No change in the data.

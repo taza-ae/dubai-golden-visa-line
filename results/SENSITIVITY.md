@@ -28,8 +28,8 @@ Each row reruns `scripts/analyse.py` with one choice changed (5% bands; bunching
 Commands:
 
 ```bash
-python scripts/build_counts.py --keep-multi-home-deals --out alt transactions_*.csv.gz && python scripts/analyse.py --data alt/sales_by_price_month.csv --out alt/results
+python scripts/build_counts.py --keep-multi-home-deals --out alt transactions_*.csv.gz && python scripts/analyse.py --data alt --out alt/results
 python scripts/analyse.py --merge-delayed 1 --out alt/merge
-python scripts/analyse.py --before 2016-01:2021-12 --out alt/base2016
-python scripts/analyse.py --before 2018-01:2022-03 --out alt/base_to_announcement
+python scripts/analyse.py --before 2016-Q1:2021-Q4 --out alt/base2016
+python scripts/analyse.py --before 2018-Q1:2022-Q1 --out alt/base_to_announcement
 ```

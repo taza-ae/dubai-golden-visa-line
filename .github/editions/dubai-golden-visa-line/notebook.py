@@ -1,7 +1,7 @@
 # %% [markdown]
 # # Dubai's AED 2M line: starter notebook
 #
-# Registered Dubai home sales by month, kind of sale and AED 10,000 price band, made by [Taza](https://taza.ae/) from Dubai
+# Registered Dubai home sales by quarter, kind of sale and AED 10,000 price band, made by [Taza](https://taza.ae/) from Dubai
 # Land Department open records. Do sales gather just above AED 2,000,000, the property value for the UAE's 10-year Golden
 # Visa, since the rule took effect on 3 October 2022? GitHub: [taza-ae/dubai-golden-visa-line](https://github.com/taza-ae/dubai-golden-visa-line)
 
@@ -14,17 +14,17 @@ def table(path):
     hits = glob.glob(f"/kaggle/input/**/{path.split('/')[-1]}", recursive=True)
     return pd.read_csv(hits[0]) if hits else pd.read_csv(f"https://raw.githubusercontent.com/taza-ae/dubai-golden-visa-line/main/{path}")
 
-c = table("data/sales_by_price_month.csv")
+c = table("data/sales_by_price_quarter.csv")
 c.head()
 
 # %% [markdown]
 # ## Sales just above and just below AED 2M, ready homes
 
 # %%
-def period(m):
-    return "2018-2021" if "2018-01" <= m <= "2021-12" else ("Oct 2022 on" if m >= "2022-10" else None)
+def period(q):
+    return "2018-2021" if "2018-Q1" <= q <= "2021-Q4" else ("Oct 2022 on" if q >= "2022-Q4" else None)
 
-r = c[c.segment == "ready"].assign(period=c.month.map(period)).dropna(subset=["period"])
+r = c[c.segment == "ready"].assign(period=c.quarter.map(period)).dropna(subset=["period"])
 above = r[(r.band_from_aed >= 2_000_000) & (r.band_from_aed < 2_100_000)].groupby("period").sales.sum()
 below = r[(r.band_from_aed >= 1_900_000) & (r.band_from_aed < 2_000_000)].groupby("period").sales.sum()
 print((above / below).round(2))

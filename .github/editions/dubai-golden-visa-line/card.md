@@ -6,7 +6,7 @@
 
 # Dubai's AED 2 million line
 
-Registered home sales in Dubai by month, kind of sale (ready or off-plan) and AED 10,000 price band, 2016 to 2026, with the
+Registered home sales in Dubai by quarter, kind of sale (ready or off-plan) and AED 10,000 price band, 2016 to 2026, with the
 results of tests of whether sales gather just above **AED 2,000,000**, the property value for the UAE's 10-year Golden Visa.
 Counted by [Taza](https://taza.ae/) from open records of the Dubai Land Department.
 
@@ -26,7 +26,9 @@ Sales registered 1 January 2016 to 10 December 2026. Synced from GitHub release 
 
 | File | Rows | What a row is |
 |---|---|---|
-| `data/sales_by_price_month.csv` | {{ROWS:data/sales_by_price_month.csv}} | Kept sales in one month, one kind of sale and one AED 10,000 band (AED 400k to 6M) |
+| `data/sales_by_price_quarter.csv` | {{ROWS:data/sales_by_price_quarter.csv}} | Kept sales in one quarter, one kind of sale and one AED 10,000 band (AED 400k to 6M) |
+| `data/sales_at_round_prices.csv` | {{ROWS:data/sales_at_round_prices.csv}} | Sales at exactly one AED 100,000 step, before or after the rule |
+| `data/sales_at_exactly_2m.csv` | {{ROWS:data/sales_at_exactly_2m.csv}} | Sales at exactly AED 2,000,000 in one quarter |
 | `data/cleaning_log.csv` | {{ROWS:data/cleaning_log.csv}} | One cleaning step and its row count |
 | `results/ratios.csv` | {{ROWS:results/ratios.csv}} | Sales just above / just below AED 2M, before and after, for one kind of sale and band width, with the placebo count |
 | `results/by_quarter.csv` | {{ROWS:results/by_quarter.csv}} | One kind of sale in one quarter |
@@ -40,7 +42,7 @@ Columns are described in `DATA-DICTIONARY.md`; the cleaning rules and tests in `
 <!--hf-->
 ```python
 from datasets import load_dataset
-counts = load_dataset("{{HF_ID}}/dubai-golden-visa-line", "sales_by_price_month", split="train").to_pandas()
+counts = load_dataset("{{HF_ID}}/dubai-golden-visa-line", "sales_by_price_quarter", split="train").to_pandas()
 ```
 <!--/hf-->
 <!--kaggle-->

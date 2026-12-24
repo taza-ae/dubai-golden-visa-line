@@ -9,29 +9,34 @@ def check(ok, msg):
     if not ok:
         fail.append(msg)
 
-rows = list(csv.DictReader(open(os.path.join(ROOT, "data", "sales_by_price_month.csv"))))
+rows = list(csv.DictReader(open(os.path.join(ROOT, "data", "sales_by_price_quarter.csv"))))
 check(set(r["segment"] for r in rows) == {"ready", "offplan", "ready_delayed"}, "three kinds of sale")
 check(all(int(r["band_to_aed"]) - int(r["band_from_aed"]) == 10_000 and int(r["band_from_aed"]) % 10_000 == 0 for r in rows), "bands are AED 10,000 and aligned")
-check(all(0 <= int(r["sales_at_band_from"]) <= int(r["sales"]) and int(r["sales"]) > 0 for r in rows), "counts are positive and exact <= all")
-check(min(r["month"] for r in rows) >= "2016-01" and max(r["month"] for r in rows) <= "2026-12", "months 2016-01 to 2026-12")
-check(len({(r["month"], r["segment"], r["band_from_aed"]) for r in rows}) == len(rows), "no repeated cells")
-check(set(rows[0].keys()) == {"month", "segment", "band_from_aed", "band_to_aed", "sales", "sales_at_band_from"}, "no column beyond counts")
+check(all(int(r["sales"]) > 0 for r in rows), "counts are positive")
+check(min(r["quarter"] for r in rows) == "2016-Q1" and max(r["quarter"] for r in rows) == "2026-Q4", "quarters 2016-Q1 to 2026-Q4")
+check(len({(r["quarter"], r["segment"], r["band_from_aed"]) for r in rows}) == len(rows), "no repeated cells")
+check(set(rows[0].keys()) == {"quarter", "segment", "band_from_aed", "band_to_aed", "sales"}, "no column beyond counts")
+check(sum(int(r["sales"]) for r in rows) == 691_878, "the counts add up to 691,878 kept sales")
+round_prices = list(csv.DictReader(open(os.path.join(ROOT, "data", "sales_at_round_prices.csv"))))
+check(min(int(r["sales"]) for r in round_prices) >= 3, "no exact price stands for fewer than three sales")
 
 # the second, separately written count agrees with the published counts
-P = {"before": ("2018-01", "2021-12"), "between": ("2022-01", "2022-09"), "after": ("2022-10", "2026-12")}
+P = {"before": ("2018-Q1", "2021-Q4"), "between": ("2022-Q1", "2022-Q3"), "after": ("2022-Q4", "2026-Q4")}
 B = {"b2m_below5": (1900000, 2000000), "b2m_above5": (2000000, 2100000), "b2m_below2_5": (1950000, 2000000),
      "b2m_above2_5": (2000000, 2050000), "b1_5m_below5": (1420000, 1500000), "b1_5m_above5": (1500000, 1580000),
      "b3m_below5": (2850000, 3000000), "b3m_above5": (3000000, 3150000)}
 mine = collections.Counter()
 for r in rows:
     for p, (a, b) in P.items():
-        if a <= r["month"] <= b:
+        if a <= r["quarter"] <= b:
             lo = int(r["band_from_aed"])
             for k, (x, y) in B.items():
                 if x <= lo < y:
                     mine[(r["segment"], p, k)] += int(r["sales"])
-            if lo == 2_000_000:
-                mine[(r["segment"], p, "b2m_exact")] += int(r["sales_at_band_from"])
+for r in csv.DictReader(open(os.path.join(ROOT, "data", "sales_at_exactly_2m.csv"))):
+    for p, (a, b) in P.items():
+        if a <= r["quarter"] <= b:
+            mine[(r["segment"], p, "b2m_exact")] += int(r["sales"])
 second = [r for r in csv.DictReader(open(os.path.join(ROOT, "results", "second_count.csv"))) if r["band"] != "total"]
 diff = [r for r in second if mine[(r["segment"], r["period"], r["band"])] != int(r["sales"])]
 check(len(second) == 81 and not diff, f"second count agrees on {len(second) - len(diff)} of {len(second)} cells")

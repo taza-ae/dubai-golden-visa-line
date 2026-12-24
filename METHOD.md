@@ -48,8 +48,11 @@ Why "Delayed Sell" is apart: it registers the title of a home at handover for a 
 date the price was set. Counting it with ready sales makes the result larger (see the checks), so the main result leaves it
 out.
 
-What the counts are: `data/sales_by_price_month.csv`, sales by month, kind of sale and AED 10,000 price band from AED 400,000
-to 6,000,000, with the number at exactly the band's lower edge. Everything else is computed from that file.
+What the counts are: `data/sales_by_price_quarter.csv`, sales by quarter, kind of sale and AED 10,000 price band from AED 400,000
+to 6,000,000. Two small files hold the sales registered at exactly a round price, which some checks need:
+`data/sales_at_round_prices.csv` (each AED 100,000 step, before and after the rule) and `data/sales_at_exactly_2m.csv`
+(by quarter). Everything else is computed from these three files. The periods begin and end with a quarter, so nothing is
+lost against counts by month.
 
 ## Test 1: above per below, against every other round price
 

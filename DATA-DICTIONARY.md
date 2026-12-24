@@ -1,18 +1,30 @@
 # Data dictionary
 
-## data/sales_by_price_month.csv
-Kept home sales (see METHOD.md) by month, kind of sale and AED 10,000 price band. Rows with no sales are omitted.
+## data/sales_by_price_quarter.csv
+Kept home sales (see METHOD.md) by quarter, kind of sale and AED 10,000 price band. Rows with no sales are omitted.
 
 | Column | Type | Meaning |
 |---|---|---|
-| month | text YYYY-MM | month of the registration date |
+| quarter | text YYYY-Qn | quarter of the registration date |
 | segment | text | `ready` (DLD procedure "Sell"), `offplan` ("Sell - Pre registration"), `ready_delayed` ("Delayed Sell", kept apart as a check) |
 | band_from_aed | integer | lower edge of the price band, AED, included |
 | band_to_aed | integer | upper edge, AED, not included (band_from_aed + 10,000) |
 | sales | integer | kept sales with a registered value in the band |
-| sales_at_band_from | integer | of those, sales registered at exactly band_from_aed |
 
-Range: AED 400,000 to 6,000,000; months 2016-01 to 2026-12 (registrations to 10 December 2026).
+Range: AED 400,000 to 6,000,000; quarters 2016-Q1 to 2026-Q4 (registrations to 10 December 2026).
+
+## data/sales_at_round_prices.csv
+Kept sales registered at exactly a multiple of AED 100,000, AED 600,000 to 5,000,000.
+
+| Column | Type | Meaning |
+|---|---|---|
+| period | text | `before` (2018 to 2021) or `after` (October 2022 to 10 December 2026) |
+| segment | text | `ready` or `offplan` |
+| price_aed | integer | the round price, AED |
+| sales | integer | kept sales at exactly that price in the period |
+
+## data/sales_at_exactly_2m.csv
+Kept sales registered at exactly AED 2,000,000: quarter, segment, sales.
 
 ## data/cleaning_log.csv
 | Column | Meaning |

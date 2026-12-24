@@ -1,7 +1,9 @@
 """Build the published counts from Dubai Land Department transaction files.
 
 Input : one or more DLD `transactions_*.csv.gz` (or .csv) files from the Dubai Pulse / data.dubai portal.
-Output: data/sales_by_price_month.csv  (month, segment, price band of AED 10,000, sales, sales at exactly the band's lower edge)
+Output: data/sales_by_price_quarter.csv (quarter, segment, price band of AED 10,000, sales)
+        data/sales_at_round_prices.csv  (sales at exactly each AED 100,000 step, before and after the rule)
+        data/sales_at_exactly_2m.csv    (sales at exactly AED 2,000,000, by quarter)
         data/cleaning_log.csv          (how many rows each step kept or dropped, by segment)
 
 Only counts leave this script. No row, building, project or area is written.
@@ -11,6 +13,11 @@ import csv, gzip, sys, os, collections
 
 LOW, HIGH, STEP = 400_000, 6_000_000, 10_000      # price range and band width written out
 FIRST_MONTH = "2016-01"
+PERIODS = {"before": ("2018-Q1", "2021-Q4"), "after": ("2022-Q4", "2026-Q4")}
+STEPS = range(600_000, 5_000_001, 100_000)         # round prices whose exact counts the tests need
+
+def quarter(month):
+    return month[:4] + "-Q" + str((int(month[5:7]) - 1) // 3 + 1)
 
 SEGMENTS = {                                       # DLD procedure name -> segment
     "Sell": "ready",                               # sale of a finished home with a title deed
@@ -75,7 +82,8 @@ def main(paths, outdir, keep_multi=False):
     #    registered value is not the price of one home. All rows of such a group are dropped.
     grp = collections.Counter((s, d, pr, pj, w) for s, m, d, pr, pj, w in rows)
     counts = collections.Counter()
-    exact = collections.Counter()
+    exact = collections.Counter({(p, s, b): 0 for p in PERIODS for s in ("ready", "offplan") for b in STEPS})
+    exact_2m = collections.Counter()
     for s, m, d, pr, pj, w in rows:
         if grp[(s, d, pr, pj, w)] > 1 and not keep_multi:
             log[s + ": multi-home deal dropped"] += 1
@@ -83,15 +91,29 @@ def main(paths, outdir, keep_multi=False):
         log[s + ": kept"] += 1
         if LOW <= w < HIGH:
             b = int(w // STEP) * STEP
-            counts[(m, s, b)] += 1
-            if w == b:
-                exact[(m, s, b)] += 1
+            q = quarter(m)
+            counts[(q, s, b)] += 1
+            if b == 2_000_000:
+                exact_2m[(q, s)] += w == b
+            for p, (first, last) in PERIODS.items():
+                if w == b and first <= q <= last and (p, s, b) in exact:
+                    exact[(p, s, b)] += 1
     os.makedirs(outdir, exist_ok=True)
-    with open(os.path.join(outdir, "sales_by_price_month.csv"), "w", newline="") as f:
+    with open(os.path.join(outdir, "sales_by_price_quarter.csv"), "w", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["month", "segment", "band_from_aed", "band_to_aed", "sales", "sales_at_band_from"])
-        for (m, s, b) in sorted(counts):
-            w.writerow([m, s, b, b + STEP, counts[(m, s, b)], exact[(m, s, b)]])
+        w.writerow(["quarter", "segment", "band_from_aed", "band_to_aed", "sales"])
+        for (q, s, b) in sorted(counts):
+            w.writerow([q, s, b, b + STEP, counts[(q, s, b)]])
+    with open(os.path.join(outdir, "sales_at_round_prices.csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["period", "segment", "price_aed", "sales"])
+        for (p, s, b) in sorted(exact, key=lambda k: (list(PERIODS).index(k[0]), k[1], k[2])):
+            w.writerow([p, s, b, exact[(p, s, b)]])
+    with open(os.path.join(outdir, "sales_at_exactly_2m.csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["quarter", "segment", "sales"])
+        for (q, s) in sorted(exact_2m):
+            w.writerow([q, s, exact_2m[(q, s)]])
     with open(os.path.join(outdir, "cleaning_log.csv"), "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["step", "rows"])

@@ -14,7 +14,7 @@ above AED 2M have outnumbered those up to 5% below it by **1.61 to 1** (3,060 ag
 **1.21 to 1** in 2018–2021. That 34% rise (95% range 19% to 49%) was matched by only 2 of 42 other AED 100,000 price steps
 tested the same way. Source: Dubai Land Department open data, counted by Taza.
 
-**[Try the band width yourself](https://taza-ae.github.io/dubai-golden-visa-line/)** · [Counts](data/sales_by_price_month.csv) · [Results](results/) · [Method](METHOD.md) · [Rule history](RULE-HISTORY.md) · [Facts](FACTS.md) · [How to cite](#how-to-cite)
+**[Try the band width yourself](https://taza-ae.github.io/dubai-golden-visa-line/)** · [Counts](data/sales_by_price_quarter.csv) · [Results](results/) · [Method](METHOD.md) · [Rule history](RULE-HISTORY.md) · [Facts](FACTS.md) · [How to cite](#how-to-cite)
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-golden-visa-line&utm_content=readme)
@@ -86,13 +86,13 @@ The commands for each check are in [`results/SENSITIVITY.md`](results/SENSITIVIT
 
 ## A sample of the counts
 
-[`data/sales_by_price_month.csv`](data/sales_by_price_month.csv): kept sales by month, kind of sale and AED 10,000 price band.
+[`data/sales_by_price_quarter.csv`](data/sales_by_price_quarter.csv): kept sales by quarter, kind of sale and AED 10,000 price band.
 
-| month | segment | band_from_aed | band_to_aed | sales | sales_at_band_from |
-|---|---|---|---|---|---|
-| 2025-05 | ready | 1990000 | 2000000 | 1 | 0 |
-| 2025-05 | ready | 2000000 | 2010000 | 46 | 43 |
-| 2025-05 | ready | 2010000 | 2020000 | 1 | 0 |
+| quarter | segment | band_from_aed | band_to_aed | sales |
+|---|---|---|---|---|
+| 2025-Q2 | ready | 1990000 | 2000000 | 2 |
+| 2025-Q2 | ready | 2000000 | 2010000 | 122 |
+| 2025-Q2 | ready | 2010000 | 2020000 | 8 |
 
 ## Quick start
 
@@ -109,7 +109,9 @@ To rebuild the counts from the registry, download the Dubai Land Department tran
 
 | Path | What it is |
 |---|---|
-| `data/sales_by_price_month.csv` | Kept home sales by month (2016-01 to 2026-12), kind of sale and AED 10,000 band, AED 400k to 6M |
+| `data/sales_by_price_quarter.csv` | Kept home sales by quarter (2016-Q1 to 2026-Q4), kind of sale and AED 10,000 band, AED 400k to 6M |
+| `data/sales_at_round_prices.csv` | Sales at exactly each AED 100,000 step from 600k to 5M, before and after the rule |
+| `data/sales_at_exactly_2m.csv` | Sales at exactly AED 2,000,000, by quarter |
 | `data/cleaning_log.csv` | Rows dropped and kept at each cleaning step |
 | `results/` | Ratios, placebo steps, bunching estimates, by quarter and by year |
 | `scripts/` | `build_counts.py` (registry → counts), `analyse.py` (counts → results), `check_counts.py` (second count), `make_demo_data.py` |
@@ -117,7 +119,7 @@ To rebuild the counts from the registry, download the Dubai Land Department tran
 | `docs/` | The interactive page, served by GitHub Pages |
 | `METHOD.md`, `RULE-HISTORY.md`, `DATA-DICTIONARY.md`, `FACTS.md`, `GAPS.md` | How, the rule's dates with sources, columns, quotable facts, what is not settled |
 
-No row of the register, no building, project or area is published: only counts by price band and month.
+No row of the register, no building, project or area is published: only counts by price band and quarter.
 
 ## Method in short
 

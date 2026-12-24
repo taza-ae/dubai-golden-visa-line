@@ -3,7 +3,7 @@
   "github": "taza-ae/dubai-golden-visa-line",
   "doi": "10.5281/zenodo.25318885",
   "title": "Dubai Home Sales at the AED 2M Golden Visa Line",
-  "subtitle": "Registered home sales by price band and month, ready and off-plan, 2016-2026",
+  "subtitle": "Registered home sales by price band and quarter, ready and off-plan, 2016-2026",
   "pretty_name": "Dubai's AED 2 million line",
   "licence": {
     "hf": {
@@ -40,11 +40,11 @@
     "tabular",
     "dubai-land-department"
   ],
-  "hf_size": "100K<n<1M",
+  "hf_size": "10K<n<100K",
   "hf_configs": [
     {
-      "config_name": "sales_by_price_month",
-      "data_files": "data/sales_by_price_month.csv",
+      "config_name": "sales_by_price_quarter",
+      "data_files": "data/sales_by_price_quarter.csv",
       "default": true
     },
     {
