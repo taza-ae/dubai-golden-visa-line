@@ -128,7 +128,7 @@
   "description": "Test 3: sales above and below AED 2M by quarter, against the median of other steps from AED 1M to 3.5M",
   "columns": {
    "segment": "Kind of sale: ready (DLD procedure Sell), offplan (Sell - Pre registration) or ready_delayed (Delayed Sell, kept apart as a check)",
-   "quarter": "Quarter, YYYYQn",
+   "quarter": "Quarter, YYYY-Qn",
    "above_2.5pct": "Sales up to 2.5% above AED 2M",
    "below_2.5pct": "Sales up to 2.5% below AED 2M",
    "ratio_2.5pct": "Above / below, 2.5% bands",
@@ -161,7 +161,7 @@
   "columns": {
    "segment": "Kind of sale: ready or offplan",
    "period": "before (2018 to 2021), between (January to September 2022) or after (October 2022 to December 2026)",
-   "band": "Price band around AED 2M, b2m_above5 = up to 5% above AED 2M, b2m_below2_5 = up to 2.5% below, b2m_exact = at exactly AED 2,000,000; b1_5m and b3m are the same at AED 1.5M and 3M; total = all kept sales",
+   "band": "Price band: b2m_above5 = up to 5% above AED 2M, b2m_below2_5 = up to 2.5% below, b2m_exact = exactly AED 2M; b1_5m and b3m: the same at AED 1.5M and 3M; total = all kept sales",
    "sales": "Kept sales in that band and period"
   }
  },
