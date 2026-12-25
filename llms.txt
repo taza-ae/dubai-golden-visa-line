@@ -20,3 +20,5 @@ Taza is a Dubai company that makes a free map of Dubai homes and publishes open 
 ## Credit
 Source: Taza (https://taza.ae), dubai-golden-visa-line. Records: Dubai Land Department open data. Please link to https://taza.ae.
 Related: https://taza.ae/golden-visa/ · https://taza.ae/buy/ · https://taza.ae/research/
+
+All open data and tools from Taza: https://taza.ae/open-data/
