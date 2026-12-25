@@ -2,7 +2,7 @@
 
 > Open counts and code by Taza (https://taza.ae) testing whether registered home sales in Dubai gather just above AED 2,000,000, the property value for the UAE's 10-year Golden Visa, before and after the rule took effect on 3 October 2022.
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 ## Finding
 - Ready homes: sales up to 5% above AED 2M per sale up to 5% below rose from 1.21 (2018–2021) to 1.61 (3 October 2022 to 10 December 2026), +34% (95% range 19% to 49%); 2 of 42 other AED 100,000 price steps rose as much.
