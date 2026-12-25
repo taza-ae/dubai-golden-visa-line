@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.2 (25 December 2026)
+
+No change in the data or the results.
+
+- `RULE-HISTORY.md`: the Dubai Land Department's Golden Visa service page was no longer on dubailand.gov.ae on
+  25 December 2026. Its row now links the Internet Archive's copy of 23 December 2026 and says so; what the page said
+  is unchanged. The README answer about mortgaged homes says the same.
+
 ## 1.1.1 (25 December 2026)
 
 No change in the data or the results.

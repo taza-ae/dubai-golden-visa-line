@@ -154,7 +154,8 @@ that weaken the result, so anyone can check them.
 purchase price or a certified current value, and several homes can be added together. Ask the authorities for your case.
 
 **Do off-plan and mortgaged homes count?** Official federal pages say yes, with conditions (approved developer or bank). The
-Dubai Land Department page still asks for a bank letter showing AED 2M paid on a mortgaged home. Details in [RULE-HISTORY.md](RULE-HISTORY.md).
+Dubai Land Department page, until it left the department's site in late December 2026, asked for a bank letter showing
+AED 2M paid on a mortgaged home. Details in [RULE-HISTORY.md](RULE-HISTORY.md).
 
 **Was there an AED 2M property route before 2022?** Not for investors on any official page we found: from 2019 the property
 route was a 5-year visa at AED 5M.
